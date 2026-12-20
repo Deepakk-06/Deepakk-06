@@ -39,14 +39,6 @@ Working on SmolVLA, OpenVLA / OFT and ACT with LeRobot on an SO-101 arm.
 
 Python, C · ROS 2 (Jazzy), SLAM, kinematics, URDF · OpenVLA, SmolVLA, ACT, LeRobot, YOLOv8, OpenCV · MPC, PID, Jetson, STM32, Raspberry Pi, ESP32, Arduino · Gazebo, MuJoCo, RViz, MATLAB, KiCad, EasyEDA, Linux
 
-## Listening
-
-<!--LASTFM:START-->
-<p align="center">
-  <a href="https://lastfm-card-psi.vercel.app/api/play"><img src="https://lastfm-card-psi.vercel.app/api/lastfm" width="340" alt="Last played on Last.fm" /></a>
-</p>
-<!--LASTFM:END-->
-
 ## Activity
 
 <picture>
